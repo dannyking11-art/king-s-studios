@@ -1,0 +1,13 @@
+{
+  "name": "kings-studios",
+  "private": true,
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning backend/server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

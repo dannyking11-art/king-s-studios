@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="King's Studios — Photography portfolio by Danny King. Capture, create, inspire.">
+  <title>King's Studios — Photography</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader"><div class="shutter"></div></div>
+
+  <div class="progress" id="progress"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">King's Studios</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Portfolio</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Clients</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-content" id="heroContent">
+        <span class="eyebrow">Portrait &middot; Landscape &middot; Editorial</span>
+        <h1>
+          <span class="line"><span>Capture</span></span>
+          <span class="line"><span>create</span></span>
+          <span class="line"><span>inspire</span></span>
+        </h1>
+        <p>Every frame is a story. I help people and places look the way they feel.</p>
+        <div class="btn-row">
+          <a href="#gallery" class="btn solid">View Portfolio</a>
+          <a href="#contact" class="btn">Book a Session</a>
+        </div>
+      </div>
+      <div class="scroll-hint"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="about">
+        <div class="about-img reveal-left">
+          <img src="https://picsum.photos/seed/photographer/800/1000" alt="Danny King, photographer">
+        </div>
+        <div class="reveal-right">
+          <span class="eyebrow">About Me</span>
+          <h2>Hi, I'm Danny King.</h2>
+          <p>Over the years, I have photographed weddings, families, brands, and quiet landscapes at dawn. My style is natural, warm, and unhurried.</p>
+          <p>I believe the best pictures happen between the poses, so I work to make every session feel relaxed and genuine.</p>
+          <div class="stats">
+            <div class="stat"><h3 data-count="650">0</h3><span>Sessions</span></div>
+            <div class="stat"><h3 data-count="12">0</h3><span>Years</span></div>
+            <div class="stat"><h3 data-count="40">0</h3><span>Awards</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery-section">
+      <div class="section-head reveal">
+        <span class="eyebrow">Selected Work</span>
+        <h2>Portfolio</h2>
+        <p>Click any image to view it fullscreen.</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="portrait">Portrait</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+        <button class="filter-btn" data-filter="editorial">Editorial</button>
+      </div>
+
+      <div class="gallery" id="gallery-grid">
+        <!-- Photos are loaded from the database by js/script.js -->
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+      <div class="section-head reveal">
+        <span class="eyebrow">What I Offer</span>
+        <h2>Services</h2>
+      </div>
+      <div class="services-grid">
+        <article class="card reveal d1">
+          <div class="icon">◐</div>
+          <h3>Portrait Sessions</h3>
+          <p>Studio or on-location portraits that capture personality, expression, and style.</p>
+          <div class="price">FROM ₦10000</div>
+        </article>
+        <article class="card reveal d2">
+          <div class="icon">✦</div>
+          <h3>Weddings</h3>
+          <p>Full-day coverage with candid moments, detail shots, and a cinematic finish.</p>
+          <div class="price">FROM ₦24000</div>
+        </article>
+        <article class="card reveal d3">
+          <div class="icon">◬</div>
+          <h3>Commercial</h3>
+          <p>Product, brand, and editorial imagery built to make your business stand out.</p>
+          <div class="price">FROM ₦100000</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+      <div class="section-head reveal">
+        <span class="eyebrow">Kind Words</span>
+        <h2>Clients</h2>
+      </div>
+      <div class="quote-wrap" id="quotes">
+        <div class="quote active">
+          <p>“Danny made us feel completely at ease. The photos felt like us, only better.”</p>
+          <cite>Maria &amp; James · Wedding</cite>
+        </div>
+        <div class="quote">
+          <p>“Our brand finally looks the way we wanted. Sharp, warm, and full of life.”</p>
+          <cite>Priya Shah · Founder, Bloom Co.</cite>
+        </div>
+        <div class="quote">
+          <p>“Patient, creative, and fast. Our family portraits are now on every wall at home.”</p>
+          <cite>The Okafor Family · Portrait</cite>
+        </div>
+      </div>
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="contact">
+        <div class="contact-info reveal-left">
+          <span class="eyebrow">Get in Touch</span>
+          <h2>Let's create something beautiful.</h2>
+          <p>Tell me about your idea and I'll reply within 24 hours.</p>
+          <div class="info-line"><i>✉</i>enobongaffiah055@gmail.com</div>
+          <div class="info-line"><i>☏</i>+234 901 5122 684</div>
+          <div class="info-line"><i>⌖</i> Based in Uyo, Akwa Ibom · Available worldwide</div>
+        </div>
+
+        <form class="form reveal-right" id="contactForm" novalidate>
+          <div class="field" data-field="name">
+            <input type="text" id="name" name="name" placeholder=" " required>
+            <label for="name">Full Name</label>
+            <div class="err">Please enter your name.</div>
+          </div>
+          <div class="field" data-field="email">
+            <input type="email" id="email" name="email" placeholder=" " required>
+            <label for="email">Email Address</label>
+            <div class="err">Please enter a valid email.</div>
+          </div>
+          <div class="field">
+            <select id="type" name="type" required>
+              <option value="" disabled selected>Session type</option>
+              <option>Portrait</option>
+              <option>Wedding</option>
+              <option>Commercial</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field" data-field="message">
+            <textarea id="message" name="message" placeholder=" " required></textarea>
+            <label for="message">Tell me about your project</label>
+            <div class="err">Message should be at least 10 characters.</div>
+          </div>
+          <button class="btn solid" type="submit">Send Message</button>
+          <p class="form-msg" id="formMsg">Thank you! Your message has been sent.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">King's Studios</div>
+    <div>© <span id="year"></span> King's Studios</div>
+    <div class="socials">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="Behance">Behance</a>
+      <a href="#" aria-label="Pinterest">Pinterest</a>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <img id="lbImg" src="" alt="">
+    <button class="lb-btn lb-next" id="lbNext" aria-label="Next">›</button>
+    <div class="lb-caption" id="lbCaption"></div>
+  </div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
